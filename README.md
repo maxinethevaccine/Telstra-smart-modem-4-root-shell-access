@@ -118,6 +118,10 @@ exploit.py [-h] [-i IFACE] [-c CERT] [-k KEY] [-s SUBNET] [-p PREFIX] [-m MAC] [
 - `exploit.py` works without any external dependencies
 - On multi-interface systems, the script uses `SO_BINDTODEVICE` to ensure traffic goes out the correct interface
 
+## Related
+
+- **Firmware dumps & CDN links:** [tsm4-Firmware-Dump](https://github.com/maxinethevaccine/tsm4-Firmware-Dump) — partition images, firmware download URLs, GSDF format docs, version comparison
+
 ## License
 
 GPL-3.0 — see [LICENSE](LICENSE)
